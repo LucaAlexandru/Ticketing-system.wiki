@@ -13,6 +13,6 @@ _This one is a bit tricky, since I'd like it so that only the parent owner of th
 - [ ] Allow admin to edit any ticket.
 # 4. Discussion/comment system
 - [ ] Allow comment thread for each ticket.
-# 5. Formatting and styling.
+# 5. Formatting and styling
 - [ ] Homepage.
 - [ ] ...
