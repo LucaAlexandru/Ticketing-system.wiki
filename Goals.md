@@ -1,0 +1,18 @@
+# 1. Database modification
+- [x] Add new entry.
+- [ ] Edit tickets.
+
+_This one is a bit tricky, since I'd like it so that only the parent owner of the ticket (or the admin) can edit their ticket. It'll probably be connected to the login functionality._
+- [x] Delete button for tickets.
+- [ ] Sort the database, search for specific authors/dates/bug names/etc.
+# 2. Accounts
+- [x] Sign up functionality.
+- [x] Log in functionality.
+- [x] Log out functionality.
+# 3. Admin special privileges
+- [ ] Allow admin to edit any ticket.
+# 4. Discussion/comment system
+- [ ] Allow comment thread for each ticket.
+# 5. Formatting and styling.
+- [ ] Homepage.
+- [ ] ...
