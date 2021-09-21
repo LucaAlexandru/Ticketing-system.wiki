@@ -1,4 +1,7 @@
 Welcome to the Ticketing-system wiki!
+# 2021-09-21
+## Accounts:
+* Added requirement of being logged in in order to see the add ticket to database functionality.
 
 # 2021-09-15
 ## User functionality:
