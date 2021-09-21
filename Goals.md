@@ -1,6 +1,6 @@
 # 1. Database modification
 - [x] Add new entry.
-- [ ] Edit tickets.
+- [x] Edit tickets.
 
 _This one is a bit tricky, since I'd like it so that only the parent owner of the ticket (or the admin) can edit their ticket. It'll probably be connected to the login functionality._
 - [x] Delete button for tickets.
