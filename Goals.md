@@ -9,7 +9,8 @@ _This one is a bit tricky, since I'd like it so that only the parent owner of th
 - [x] Sign up functionality.
 - [x] Log in functionality.
 - [x] Log out functionality.
-- [ ] Only allow users who are logged in to access the "add new ticket to database" functionality.
+- [x] Only allow users who are logged in to access the "add new ticket to database" functionality.
+- [ ] Redirect after login.
 # 3. Admin special privileges
 - [ ] Allow admin to edit any ticket.
 # 4. Discussion/comment system
