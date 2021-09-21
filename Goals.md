@@ -11,6 +11,7 @@ _This one is a bit tricky, since I'd like it so that only the parent owner of th
 - [x] Log out functionality.
 # 3. Admin special privileges
 - [ ] Allow admin to edit any ticket.
+- [ ] Only allow users who are logged in to access the "add new ticket to database" functionality.
 # 4. Discussion/comment system
 - [ ] Allow comment thread for each ticket.
 # 5. Formatting and styling
