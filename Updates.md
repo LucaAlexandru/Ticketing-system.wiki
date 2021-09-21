@@ -2,6 +2,7 @@ Welcome to the Ticketing-system wiki!
 # 2021-09-21
 ## Accounts:
 * Added requirement of being logged in in order to see the add ticket to database functionality.
+* Added redirect functionality after logging in. It also takes into account which page the user was trying to access when they are notified of a login requirement.
 
 # 2021-09-15
 ## User functionality:
