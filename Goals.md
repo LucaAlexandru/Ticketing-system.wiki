@@ -18,3 +18,5 @@ _This one is a bit tricky, since I'd like it so that only the parent owner of th
 # 5. Formatting and styling
 - [ ] Homepage.
 - [ ] ...
+# Security
+- Users should only be able to access the edit page of their own tickets, not others as well.
