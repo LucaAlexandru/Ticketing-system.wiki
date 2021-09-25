@@ -1,4 +1,7 @@
 Welcome to the Ticketing-system wiki!
+# 2021-09-24
+* Initial work on the comment system, created models and mapped relationship between comments and tickets.
+
 # 2021-09-23
 * Created bat file to start the server more easily.
 
